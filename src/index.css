@@ -1,0 +1,133 @@
+:root {
+  --bg: #f4f7fb;
+  --surface: #ffffff;
+  --surface2: #f8fafc;
+  --border: #e5e9f2;
+
+  --text: #0f172a;
+  --muted: #475569;
+
+  --primary: #2563eb;
+  --primary-2: #0ea5e9;
+  --danger: #dc2626;
+
+  --radius: 16px;
+  --shadow: 0 16px 40px rgba(15, 23, 42, 0.1);
+  --shadow2: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: linear-gradient(180deg, #eef3ff, var(--bg));
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+main {
+  width: min(1040px, calc(100% - 32px));
+  margin: 22px auto 48px;
+}
+
+.home,
+.history,
+.about {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 22px;
+}
+
+/* ===== Shared Page Components ===== */
+
+/* Page Hero */
+.pageHero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 18px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background:
+    radial-gradient(800px 240px at 15% 0%, rgba(37,99,235,0.12), transparent 60%),
+    radial-gradient(800px 240px at 85% 0%, rgba(14,165,233,0.10), transparent 60%),
+    linear-gradient(180deg, #ffffff, #fbfdff);
+  box-shadow: var(--shadow2);
+  margin-bottom: 14px;
+}
+
+.pageHero__title {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: -0.3px;
+}
+
+.pageHero__sub {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+/* Pill / Badge */
+.pill {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-weight: 900;
+  font-size: 12px;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  font-weight: 900;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease, opacity 0.15s ease;
+}
+
+.btn--ghost {
+  background: var(--surface2);
+}
+
+.btn--ghost:hover {
+  transform: translateY(-1px);
+  background: rgba(37,99,235,0.10);
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Empty state */
+.empty {
+  text-align: center;
+  padding: 18px;
+  border: 1px dashed rgba(15,23,42,0.18);
+  border-radius: var(--radius);
+  background: #fbfdff;
+}
+
+.empty__icon { font-size: 28px; }
+.empty__title { margin-top: 8px; font-weight: 1000; }
+.empty__sub { margin-top: 4px; color: var(--muted); font-weight: 700; }

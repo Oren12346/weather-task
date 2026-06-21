@@ -1,0 +1,42 @@
+.aboutGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (max-width: 950px) {
+  .aboutGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #ffffff;
+  box-shadow: var(--shadow2);
+  padding: 16px;
+}
+
+.card__title {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 1000;
+}
+
+.card__text {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.list {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.list li {
+  margin: 6px 0;
+}

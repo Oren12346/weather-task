@@ -1,0 +1,36 @@
+.panelLite {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #ffffff;
+  box-shadow: var(--shadow2);
+  padding: 14px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.table thead th {
+  text-align: left;
+  padding: 12px;
+  background: #f1f5ff;
+  color: #0b2a6f;
+  font-weight: 1000;
+}
+
+.table tbody td {
+  padding: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.table tbody tr:nth-child(even) td {
+  background: #fbfdff;
+}
+
+.table tbody tr:hover td {
+  background: rgba(37,99,235,0.06);
+}
